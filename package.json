@@ -1,0 +1,14 @@
+{
+  "name": "klub100",
+  "version": "1.0.0",
+  "description": "a klub100 generator",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "AugementedDuck",
+  "license": "GPL-3.0-or-later",
+  "dependencies": {
+    "play-sound": "^1.1.6"
+  }
+}
